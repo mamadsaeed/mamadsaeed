@@ -29,6 +29,14 @@ I build backend services in C# and work across the stack. I also build libraries
 
 ## 🚀 Projects
 
+### 💬 Telegram.TinyASR.Net
+
+Run Telegram's TinyASR engine from .NET for on-device transcription of recordings and live audio, with optional automatic language detection.
+
+![Animated example showing incoming audio transcribed on-device into the words Hello, world](assets/tinyasr-transcription.gif)
+
+[GitHub repository](https://github.com/mamadsaeed/Telegram.TinyASR.Net) · [NuGet package](https://www.nuget.org/packages/Telegram.TinyASR.Net)
+
 ### 🔎 E5Embedding.Net
 
 Generate E5 text embeddings from .NET for semantic search and retrieval-augmented generation (RAG). The library runs on ONNX Runtime and supports CUDA and DirectML with CPU fallback.
@@ -44,14 +52,6 @@ Augment COCO instance segmentation datasets with Python and OpenCV. The tool app
 ![Animated 90-degree rotation of an image region with its segmentation polygon and bounding box](assets/coco-augmentation.gif)
 
 [GitHub repository](https://github.com/mamadsaeed/Augmentation-COCO.Json)
-
-### 💬 Telegram.TinyASR.Net
-
-Run Telegram's TinyASR engine from .NET for on-device transcription of recordings and live audio, with optional automatic language detection.
-
-![Animated example showing incoming audio transcribed on-device into the words Hello, world](assets/tinyasr-transcription.gif)
-
-[GitHub repository](https://github.com/mamadsaeed/Telegram.TinyASR.Net) · [NuGet package](https://www.nuget.org/packages/Telegram.TinyASR.Net)
 
 ## 📈 GitHub activity
 
